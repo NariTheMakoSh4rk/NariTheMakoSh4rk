@@ -60,7 +60,8 @@ $${\color{#ab8b63} }$$ ㅤ</br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/d87997bf8ae66266e302fce11f94ad5c5f98967f/Screenshot%202026-11-23%2012.16.48%20AM.png)](https://github.com/pt-everypony) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/6ed0f0b0d4118643292f31f824a68cd6f545e917/Screenshot%202026-11-27%208.27.10%20PM.png)](https://github.com/THE-TEMPIST) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/653a3d1f31710ca41a55dc21105e6e810e333fb5/Screenshot%202026-11-27%208.38.52%20PM.png)](https://github.com/pony-town-nominations) <br>
-[![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/1590d91e6b82ad40b845bd41e8ee9e73a7e39d0a/Screenshot%202026-11-28%202.51.24%20AM.png)](https://github.com/Bunny-town)
+[![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/1590d91e6b82ad40b845bd41e8ee9e73a7e39d0a/Screenshot%202026-11-28%202.51.24%20AM.png)](https://github.com/Bunny-town) <br>
+[![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/33cb0cc785fc3fbd9aa22147af99bdbdfa8a59b9/Screenshot%202026-11-28%207.31.10%20PM.png)](https://github.com/Knox-Event) <br>
     </p>
   </details>
 </div>
