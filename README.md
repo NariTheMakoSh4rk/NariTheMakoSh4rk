@@ -59,7 +59,7 @@ $${\color{#ab8b63} }$$ ㅤ</br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/020ce90210666066ac6da1baac4b30b41c0d7957/Screenshot%202026-11-04%205.01.11%20PM.png)](https://github.com/daggerstruckmage) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/503b1689b6040baed45259f85cb9b7a8ed73cf82/Screenshot%202026-11-03%203.12.39%20PM.png)](https://github.com/pt-of-forsaken) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/d87997bf8ae66266e302fce11f94ad5c5f98967f/Screenshot%202026-11-23%2012.16.48%20AM.png)](https://github.com/pt-everypony) <br>
-[![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/6ed0f0b0d4118643292f31f824a68cd6f545e917/Screenshot%202026-11-27%208.27.10%20PM.png)](https://github.com/THE-TEMPIST) <br>
+[![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/f46c3f918a158dbfee8d3238450f44a54e5c04aa/Screenshot%202026-12-07%2012.51.34%20AM.png)](https://github.com/THE-TEMPIST) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/653a3d1f31710ca41a55dc21105e6e810e333fb5/Screenshot%202026-11-27%208.38.52%20PM.png)](https://github.com/pony-town-nominations) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/e0d5fa2b97d303b4cddf8bcbc483eaff2593e749/Screenshot%202026-12-07%2012.47.33%20AM.png)](https://github.com/Bunny-town) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/33cb0cc785fc3fbd9aa22147af99bdbdfa8a59b9/Screenshot%202026-11-28%207.31.10%20PM.png)](https://github.com/Knox-Event) <br>
