@@ -63,6 +63,9 @@ $${\color{#ab8b63} }$$ ㅤ</br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/653a3d1f31710ca41a55dc21105e6e810e333fb5/Screenshot%202026-11-27%208.38.52%20PM.png)](https://github.com/pony-town-nominations) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/e0d5fa2b97d303b4cddf8bcbc483eaff2593e749/Screenshot%202026-12-07%2012.47.33%20AM.png)](https://github.com/Bunny-town) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/33cb0cc785fc3fbd9aa22147af99bdbdfa8a59b9/Screenshot%202026-11-28%207.31.10%20PM.png)](https://github.com/Knox-Event) <br>
+[![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/152951a9a65666785d6e81d55c94a7229a5a6d48/Screenshot%202026-12-11%207.55.08%20PM.png)](https://github.com/Knox-Event) <br>
+[![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/152951a9a65666785d6e81d55c94a7229a5a6d48/Screenshot%202026-12-11%207.55.08%20PM.png)](https://github.com/Knox-Event) <br>
+
     </p>
   </details>
 </div>
