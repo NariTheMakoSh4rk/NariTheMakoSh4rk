@@ -65,6 +65,8 @@ $${\color{#ab8b63} }$$ ㅤ</br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/33cb0cc785fc3fbd9aa22147af99bdbdfa8a59b9/Screenshot%202026-11-28%207.31.10%20PM.png)](https://github.com/Knox-Event) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/152951a9a65666785d6e81d55c94a7229a5a6d48/Screenshot%202026-12-11%207.55.08%20PM.png)](https://github.com/pt-hall-of-fans) <br>
 [![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/b2241d2cd0931a9072a1ba62e384ebf3598332fc/Screenshot%202026-12-11%207.56.18%20PM.png)](https://github.com/Ponytowns-rewards) <br>
+[![Alt Text](https://github.com/NariTheMakoSh4rk/NariTheMakoSh4rk/blob/98367b2e5429089cf4a0b18dacb8a1f9e16e7f47/Screenshot%202026-12-16%2010.57.21%20PM.png)](https://github.com/PT-OF-CHRISTMAS) <br>
+
     </p>
   </details>
 </div>
